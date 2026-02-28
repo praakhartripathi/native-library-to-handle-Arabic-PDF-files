@@ -16,4 +16,10 @@ dev_dependencies:
   flutter_lints: ^5.0.0
 
 flutter:
-  uses-material-design: false
+  plugin:
+    platforms:
+      android:
+        package: com.praakhartripathi.native_arabic_pdf
+        pluginClass: NativeArabicPdfPlugin
+      ios:
+        pluginClass: NativeArabicPdfPlugin
